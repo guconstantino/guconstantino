@@ -5,6 +5,7 @@
 I build the infrastructure between design and code — tokens, components and AI workflows that keep them in sync.
 
 [![iF DESIGN AWARD 2026 Winner](https://img.shields.io/badge/iF_DESIGN_AWARD_2026-Winner_·_Product_UX-yellow?style=for-the-badge)](https://ifdesign.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gustavoconstantino.com-black?style=for-the-badge&logo=safari)](https://gustavoconstantino.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gustavoconstantino-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gustavoconstantino/)
 
 ---
@@ -50,6 +51,7 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 
 | Project | What it is |
 |---|---|
+| [**Handheld Hub**](https://github.com/guconstantino/handheld-hub) · [Showcase](https://handheldhub.gustavoconstantino.com) | Accessible, zero-build edge gaming portal syncing 15,000+ games across 5 devices. Cloudflare Workers, D1 SQL, R2, sub-15ms Android ADB bridge, WCAG 2.2 AA / APCA Lc ≥ 75, and CRC-32 deep deduplication |
 | **openVS** · [Storybook](https://storybook-static-seven-umber.vercel.app) · [Playroom](https://vsone-editor.vercel.app) | Multi-brand design system in **Lit + TypeScript**. Its own Figma-Variables-to-CSS token compiler, zero magic values, WCAG 2.1 AA, Changesets releases and opt-in adoption telemetry |
 | [**WatchDraw**](https://github.com/guconstantino/GalaxyWatchDrawing) | Standalone Wear OS drawing app on Google Play (Kotlin, Jetpack Compose): smooth strokes, gesture undo/redo with haptics and offline-first sync to Google Photos |
 | [**3mfmacOSPreview**](https://github.com/guconstantino/3mfmacOSPreview) | macOS Quick Look extension (Swift) that previews `.3mf` / `.gcode` / `.bgcode` 3D-printing files |
@@ -70,7 +72,7 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 ### 🧰 Toolbox
 
 **Design systems:** Figma Variables · Figma Plugin & REST API · Design Tokens (3-tier) · Storybook · zeroheight · SemVer & Changesets
-**Engineering:** TypeScript · Lit / Web Components · React · HTML/CSS · Kotlin / Jetpack Compose · Swift
+**Engineering:** TypeScript · Lit / Web Components · React · HTML/CSS · Cloudflare Workers & D1 · Python · Kotlin / Compose · Swift
 **AI:** Figma MCP · Claude Code · Cursor · custom agent skills for DS QA
 **Craft:** Product & interaction design · Accessibility (WCAG) · Motion · Illustration
 
