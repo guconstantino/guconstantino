@@ -51,6 +51,7 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 
 | Project | What it is |
 |---|---|
+| [**AmbiFrame**](https://github.com/guconstantino/ambiframe) · [Release](https://github.com/guconstantino/ambiframe/releases/tag/v1.0.0) | Open-source ambient art display turning Samsung Smart TVs (Tizen 3.0+) into a cinematic "The Frame". Daily 4K Unsplash curation, hyperlocal weather (Open-Meteo), regional news reader with mobile QR handoff, TMDB streaming radar, and OLED/QLED anti-burn-in engine. Zero-dependency Vanilla JS, native D-pad spatial navigation, and sub-2 MB `.wgt` package |
 | [**Handheld Hub**](https://github.com/guconstantino/handheld-hub) · [Showcase](https://handheldhub.gustavoconstantino.com) | Accessible, zero-build edge gaming portal syncing 15,000+ games across 5 devices. Cloudflare Workers, D1 SQL, R2, sub-15ms Android ADB bridge, WCAG 2.2 AA / APCA Lc ≥ 75, and CRC-32 deep deduplication |
 | **openVS** · [Storybook](https://storybook-static-seven-umber.vercel.app) · [Playroom](https://vsone-editor.vercel.app) | Multi-brand design system in **Lit + TypeScript**. Its own Figma-Variables-to-CSS token compiler, zero magic values, WCAG 2.1 AA, Changesets releases and opt-in adoption telemetry |
 | [**WatchDraw**](https://github.com/guconstantino/GalaxyWatchDrawing) | Standalone Wear OS drawing app on Google Play (Kotlin, Jetpack Compose): smooth strokes, gesture undo/redo with haptics and offline-first sync to Google Photos |
