@@ -84,7 +84,7 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 `2025–now` **Caju**: Senior Product Designer, CastanhaDS
 `2023–24` **Itaú Unibanco**: Senior Product Designer, Itaú Design System
 `2022` **Banco next**: UX Lead, Design System
-`2021–22` **Ame Digital**: Senior Product Designer, Design Systems & Ops
+`2021–22` **Ame Digital**: Product Designer, Design Systems & Ops
 `2020–21` **Livework**: Product / UX Designer for Unimed (telemedicine & wellbeing)
 `2017–20` Brand, visual and digital design in Londrina (Advise, Egg, LevelX, IRRA, Folks)
 
