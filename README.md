@@ -22,7 +22,7 @@ I build the infrastructure between design and code — tokens, components and AI
 
 **CastanhaDS** · Caju · 2025–now
 A fast-growing benefits platform with two legacy component libraries and no shared token model.
-- **Coexistence over big-bang migration** for 46 teams: stable library alongside legacy, 3-month deprecation window per component. Stable-library adoption went from **8% to 78%** of Figma instances (Apr–Jul → Oct–Dec 2026)
+- **Coexistence over big-bang migration** for 26 teams: stable library alongside legacy, 3-month deprecation window per component. Stable-library adoption went from **8% to 78%** of Figma instances (Apr–Jul → Oct–Dec 2026)
 - **0 bugs in the stable library vs 69 in legacy** (H1 report) · docs coverage **54% → 71%** (team results I contributed to)
 - **Component decisions:** Side Menu from 7 sets / 76 variants to 1 set with 2 variants and a Slot; System Banner defined after a benchmark of 11 design systems; Slider and Multi Select built fully tokenized and AA
 - **Motion tokens:** Primitive → Theme → Brand Style → Motion Style → Component, with 7 named intents; motion variables grew from 15 to 103
@@ -51,13 +51,9 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 
 | Project | What it is |
 |---|---|
-| **openVS** · [Storybook](https://storybook-static-seven-umber.vercel.app) · [Playroom](https://vsone-editor.vercel.app) · [Case](https://gustavoconstantino.com/work/openvs) | Multi-brand design system in **Lit 3 + TypeScript**: its own Figma-Variables-to-CSS token compiler (3 layers), 14 components, zero magic values, Storybook 10 with a11y, Chromatic and Vitest, Changesets releases and opt-in adoption telemetry |
+| **openVS** · [Storybook](https://storybook-static-seven-umber.vercel.app) · [Playroom](https://vsone-editor.vercel.app) | Multi-brand design system in **Lit 3 + TypeScript**: its own Figma-Variables-to-CSS token compiler (3 layers), 14 components, zero magic values, Storybook 10 with a11y, Chromatic and Vitest, Changesets releases and opt-in adoption telemetry |
 | [**AmbiFrame**](https://github.com/guconstantino/ambiframe) · [Release](https://github.com/guconstantino/ambiframe/releases/tag/v1.0.0) | Open-source ambient art display for Samsung Smart TVs (Tizen 3.0+): daily 4K photography, local weather, a news reader with QR handoff and an anti-burn-in engine. Zero-dependency vanilla JS with D-pad spatial navigation |
-| [**Handheld Hub**](https://github.com/guconstantino/handheld-hub) | Zero-build edge app on Cloudflare Workers, D1 and R2 that syncs a game library across 5 devices, built to WCAG 2.2 AA |
-| [**WatchDraw**](https://github.com/guconstantino/GalaxyWatchDrawing) | Standalone Wear OS drawing app on Google Play (Kotlin, Jetpack Compose): smooth strokes, gesture undo/redo with haptics and offline-first sync |
 | [**3mfmacOSPreview**](https://github.com/guconstantino/3mfmacOSPreview) | macOS Quick Look extension (Swift) that previews `.3mf` / `.gcode` / `.bgcode` 3D-printing files |
-| [**AndroidHapticFeedbackCreator**](https://github.com/guconstantino/AndroidHapticFeedbackCreator) | Android app (Kotlin, Compose) to compose, preview and share vibration patterns |
-| [**NFC-KeyChain-3D**](https://github.com/guconstantino/NFC-KeyChain-3D) | Customizable 3D-printable keychain generator with an NFC slot |
 
 ---
 
