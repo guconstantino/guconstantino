@@ -10,9 +10,9 @@ I build the infrastructure between design and code — tokens, components and AI
 
 ---
 
-### 🌰 Now
+### 🌰 Recent
 
-**Senior Product Designer at [Caju](https://www.caju.com.br)** on the **CastanhaDS** design system: component architecture, color and motion tokens across Figma, React and Flutter, plus a living docs portal and an **AI Fidelity Protocol** where AI audits design-to-code fidelity instead of authoring design.
+**Senior Product Designer at [Caju](https://www.caju.com.br)** (2025–2026) on the **CastanhaDS** design system: component architecture, color and motion tokens across Figma, React and Flutter, plus a living docs portal and an **AI Fidelity Protocol** where AI audits design-to-code fidelity instead of authoring design.
 
 🎤 Spoke at **[Detach! 26](https://www.detach.com.br/)** (Fortaleza, Nov 21, 2026): *"Motion para Design System: Interações e Movimentos em Escala"*, with Juliana Cerejo.
 
@@ -20,7 +20,7 @@ I build the infrastructure between design and code — tokens, components and AI
 
 ### 🧩 Selected work
 
-**CastanhaDS** · Caju · 2025–now
+**CastanhaDS** · Caju · 2025–2026
 A fast-growing benefits platform with two legacy component libraries and no shared token model.
 - **Coexistence over big-bang migration** for 26 teams: stable library alongside legacy, 3-month deprecation window per component. Stable-library adoption went from **8% to 78%** of Figma instances (Apr–Jul → Oct–Dec 2026)
 - **0 bugs in the stable library vs 69 in legacy** (H1 report) · docs coverage **54% → 71%** (team results I contributed to)
