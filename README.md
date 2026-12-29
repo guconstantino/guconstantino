@@ -52,7 +52,6 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 | Project | What it is |
 |---|---|
 | **Orib** · [Case](https://gustavoconstantino.com/work/orib) · [Site](https://orib.gustavoconstantino.com) | Theme-agnostic, multi-theme design system in **Web Components**, with a docs portal and an MCP server so coding agents can read tokens and components. Tested by AI agents acting as its first customers. Invite-only beta; code not public yet |
-| **openVS** · [Storybook](https://storybook-static-seven-umber.vercel.app) · [Playroom](https://vsone-editor.vercel.app) | Multi-brand design system in **Lit 3 + TypeScript**: its own Figma-Variables-to-CSS token compiler (3 layers), 14 components, zero magic values, Storybook 10 with a11y, Chromatic and Vitest, Changesets releases and opt-in adoption telemetry |
 | [**AmbiFrame**](https://github.com/guconstantino/ambiframe) · [Release](https://github.com/guconstantino/ambiframe/releases/tag/v1.0.0) | Open-source ambient art display for Samsung Smart TVs (Tizen 3.0+): daily 4K photography, local weather, a news reader with QR handoff and an anti-burn-in engine. Zero-dependency vanilla JS with D-pad spatial navigation |
 | [**3mfmacOSPreview**](https://github.com/guconstantino/3mfmacOSPreview) | macOS Quick Look extension (Swift) that previews `.3mf` / `.gcode` / `.bgcode` 3D-printing files |
 
