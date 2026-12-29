@@ -22,7 +22,7 @@ I build the infrastructure between design and code — tokens, components and AI
 
 **CastanhaDS** · Caju · 2025–2026
 A fast-growing benefits platform with two legacy component libraries and no shared token model.
-- **Coexistence over big-bang migration** for 26 teams: stable library alongside legacy, 3-month deprecation window per component. Stable-library adoption went from **8% to 78%** of Figma instances (Apr–Jul → Oct–Dec 2026)
+- **Coexistence over big-bang migration** for 26 teams: stable library alongside legacy, 3-month deprecation window per component.
 - **0 bugs in the stable library vs 69 in legacy** (H1 report) · docs coverage **54% → 71%** (team results I contributed to)
 - **Component decisions:** Side Menu from 7 sets / 76 variants to 1 set with 2 variants and a Slot; System Banner defined after a benchmark of 11 design systems; Slider and Multi Select built fully tokenized and AA
 - **Motion tokens:** Primitive → Theme → Brand Style → Motion Style → Component, with 7 named intents; motion variables grew from 15 to 103
@@ -37,7 +37,7 @@ A fast-growing benefits platform with two legacy component libraries and no shar
 
 **Itaú Design System (iDS)** · Itaú Unibanco · 2023–2024
 The multi-brand design system of Latin America's largest private bank ran as 90+ hand-mirrored Figma files; a single component fix could take up to three days across ~40 libraries. I co-led the rebuild on Figma Variables:
-- **90+ files → 3 base libraries (−95%)**, supporting **30+ brand themes** (Itaú, Personnalité, Uniclass, iti, íon, Credicard…) in light and dark
+- **90+ files → 3 base libraries (−95%)**, supporting **30+ brand themes** (Itaú, Personnalité, Uniclass, Iti, Íon, Magalu and others) in light and dark
 - **60+ components** used by **10k+ people** across design, engineering and product, **~800k component insertions per month**
 - Figma API tooling for releases and handoff
 - 🏅 23rd Walther Moreira Salles Award (2024) · 🥈 Silver, 13th Brazilian Design Award (2023) — part of the recognized work
