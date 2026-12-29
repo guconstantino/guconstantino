@@ -47,11 +47,17 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 
 ---
 
+### 🌱 Own product
+
+**Orib** · [Case](https://gustavoconstantino.com/work/orib) · [Site](https://orib.gustavoconstantino.com)
+Framework-agnostic, multi-theme design system in Web Components and CSS custom properties, with a docs portal and an MCP server so coding agents can read its tokens and components. AI agents use it as its first customers and report what breaks. Early preview, by invitation; code not public yet.
+
+---
+
 ### 🛠️ Side projects
 
 | Project | What it is |
 |---|---|
-| **Orib** · [Case](https://gustavoconstantino.com/work/orib) · [Site](https://orib.gustavoconstantino.com) | Theme-agnostic, multi-theme design system in **Web Components**, with a docs portal and an MCP server so coding agents can read tokens and components. Tested by AI agents acting as its first customers. Invite-only beta; code not public yet |
 | [**AmbiFrame**](https://github.com/guconstantino/ambiframe) · [Release](https://github.com/guconstantino/ambiframe/releases/tag/v1.0.0) | Open-source ambient art display for Samsung Smart TVs (Tizen 3.0+): daily 4K photography, local weather, a news reader with QR handoff and an anti-burn-in engine. Zero-dependency vanilla JS with D-pad spatial navigation |
 | [**3mfmacOSPreview**](https://github.com/guconstantino/3mfmacOSPreview) | macOS Quick Look extension (Swift) that previews `.3mf` / `.gcode` / `.bgcode` 3D-printing files |
 
