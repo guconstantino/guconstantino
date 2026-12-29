@@ -22,7 +22,7 @@ I build the infrastructure between design and code — tokens, components and AI
 
 **CastanhaDS** · Caju · 2025–2026
 A fast-growing benefits platform with two legacy component libraries and no shared token model.
-- **Coexistence over big-bang migration** for 26 teams: stable library alongside legacy, 3-month deprecation window per component. Stable-library adoption went from **8% to 78%** of Figma instances (Apr–Jul → Oct–Dec 2026)
+- **Coexistence over big-bang migration** for 26 teams: stable library alongside legacy, 3-month deprecation window per component.
 - **0 bugs in the stable library vs 69 in legacy** (H1 report) · docs coverage **54% → 71%** (team results I contributed to)
 - **Component decisions:** Side Menu from 7 sets / 76 variants to 1 set with 2 variants and a Slot; System Banner defined after a benchmark of 11 design systems; Slider and Multi Select built fully tokenized and AA
 - **Motion tokens:** Primitive → Theme → Brand Style → Motion Style → Component, with 7 named intents; motion variables grew from 15 to 103
@@ -37,7 +37,7 @@ A fast-growing benefits platform with two legacy component libraries and no shar
 
 **Itaú Design System (iDS)** · Itaú Unibanco · 2023–2024
 The multi-brand design system of Latin America's largest private bank ran as 90+ hand-mirrored Figma files; a single component fix could take up to three days across ~40 libraries. I co-led the rebuild on Figma Variables:
-- **90+ files → 3 base libraries (−95%)**, supporting **30+ brand themes** (Itaú, Personnalité, Uniclass, iti, íon, Credicard…) in light and dark
+- **90+ files → 3 base libraries (−95%)**, supporting **30+ brand themes** (Itaú, Personnalité, Uniclass, Iti, Íon, Magalu and others) in light and dark
 - **60+ components** used by **10k+ people** across design, engineering and product, **~800k component insertions per month**
 - Figma API tooling for releases and handoff
 - 🏅 23rd Walther Moreira Salles Award (2024) · 🥈 Silver, 13th Brazilian Design Award (2023) — part of the recognized work
@@ -47,11 +47,17 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 
 ---
 
-### 🛠️ Building in public
+### 🌱 Own product
+
+**Orib** · [Case](https://gustavoconstantino.com/work/orib) · [Site](https://orib.gustavoconstantino.com)
+Framework-agnostic, multi-theme design system in Web Components and CSS custom properties, with a docs portal and an MCP server so coding agents can read its tokens and components. AI agents use it as its first customers and report what breaks. Early preview, by invitation; code not public yet.
+
+---
+
+### 🛠️ Side projects
 
 | Project | What it is |
 |---|---|
-| **openVS** · [Storybook](https://storybook-static-seven-umber.vercel.app) · [Playroom](https://vsone-editor.vercel.app) | Multi-brand design system in **Lit 3 + TypeScript**: its own Figma-Variables-to-CSS token compiler (3 layers), 14 components, zero magic values, Storybook 10 with a11y, Chromatic and Vitest, Changesets releases and opt-in adoption telemetry |
 | [**AmbiFrame**](https://github.com/guconstantino/ambiframe) · [Release](https://github.com/guconstantino/ambiframe/releases/tag/v1.0.0) | Open-source ambient art display for Samsung Smart TVs (Tizen 3.0+): daily 4K photography, local weather, a news reader with QR handoff and an anti-burn-in engine. Zero-dependency vanilla JS with D-pad spatial navigation |
 | [**3mfmacOSPreview**](https://github.com/guconstantino/3mfmacOSPreview) | macOS Quick Look extension (Swift) that previews `.3mf` / `.gcode` / `.bgcode` 3D-printing files |
 
@@ -77,10 +83,10 @@ Multi-platform, multi-brand design system: a global token library feeding the co
 
 ### 🗺️ Path
 
-`2025–now` **Caju**: Senior Product Designer, CastanhaDS
+`2025–26` **Caju**: Senior Product Designer, CastanhaDS
 `2023–24` **Itaú Unibanco**: Senior Product Designer, Itaú Design System
 `2022` **Banco next**: UX Lead, Design System
-`2021–22` **Ame Digital**: Product Designer, Design Systems & Ops
+`2021–22` **Ame Digital**: Senior Product Designer, Design Systems & Ops
 `2020–21` **Livework**: Product / UX Designer for Unimed (telemedicine & wellbeing)
 `2017–20` Brand, visual and digital design in Londrina (Advise, Egg, LevelX, IRRA, Folks)
 
@@ -90,6 +96,6 @@ Postgrad in Digital Product Design (UX/UI) and B.A. in Visual Arts & Multimedia 
 
 ### 🕹️ Beyond the screen
 
-Retro-gaming hardware, 3D printing, digital illustration, and co-working with Bolota 🐶 and Token 🐱. Based in Londrina, Brazil · open to global remote roles · 🇧🇷 Também falo português.
+Retro-gaming hardware, 3D printing, digital illustration, and co-working with Bolota 🐶 and Token 🐱. Based in Londrina, Brazil · open to relocation and global remote roles · 🇧🇷 Também falo português.
 
 Older visual and brand work lives on [Behance](https://www.behance.net/gustavoconstantino).
