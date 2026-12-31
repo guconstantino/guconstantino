@@ -96,6 +96,6 @@ Postgrad in Digital Product Design (UX/UI) and B.A. in Visual Arts & Multimedia 
 
 ### 🕹️ Beyond the screen
 
-Retro-gaming hardware, 3D printing, digital illustration, and co-working with Bolota 🐶 and Token 🐱. Based in Londrina, Brazil · open to relocation and global remote roles · 🇧🇷 Também falo português.
+Retro-gaming hardware, 3D printing, digital illustration, and co-working with Bolota 🐶 and Token 🐱. Based in Londrina, Brazil · open to global remote roles · 🇧🇷 Também falo português.
 
 Older visual and brand work lives on [Behance](https://www.behance.net/gustavoconstantino).
